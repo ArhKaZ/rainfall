@@ -1,0 +1,4 @@
+- Use ghidra to see how the program work
+- See that a shell can be launched but we need to pass a if condition
+- Convert the hexa number, you see it's 423, type ./level0 423 and you get a new shell
+- You can exploit it to cat the .pass of level1

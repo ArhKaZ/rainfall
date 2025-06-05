@@ -1,0 +1,2 @@
+-first search to shellcode
+-next try to use addr of system and /bin/sh
